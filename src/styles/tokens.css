@@ -1,0 +1,141 @@
+/* ==========================================================================
+   Wyrd Design System — Tokens
+   Single source of truth for Light & Dark themes, Typography, Spacing, Radii
+   ========================================================================== */
+
+:root {
+  /* ---- Surfaces ---- */
+  --ds-bg: #f5f2e8;
+  --ds-surface: #fbf9f3;
+  --ds-surface-subtle: #efebde;
+  --ds-surface-hover: #eae5d5;
+  --ds-sidebar: #ebe7d9;
+
+  /* ---- Borders ---- */
+  --ds-border: #dcd6c4;
+  --ds-border-strong: #c4bba6;
+
+  /* ---- Ink ---- */
+  --ds-ink: #1e1c17;
+  --ds-ink-soft: #4c483f;
+  --ds-muted: #6e685b;
+  --ds-faint: #8e887a;
+
+  /* ---- Semantic Ownership & Status ---- */
+  --ds-accent: #1e1c17;
+  --ds-accent-fg: #fbf9f3;
+
+  --ds-us: #9f5a10;           /* Waiting on US (warm amber/ochre) */
+  --ds-us-bg: rgba(159, 90, 16, 0.09);
+  --ds-us-border: rgba(159, 90, 16, 0.28);
+
+  --ds-client: #1f5c94;       /* Waiting on CLIENT (cool slate blue) */
+  --ds-client-bg: rgba(31, 92, 148, 0.085);
+  --ds-client-border: rgba(31, 92, 148, 0.28);
+
+  --ds-danger: #b42d1e;       /* Blocked / Overdue */
+  --ds-danger-bg: rgba(180, 45, 30, 0.085);
+  --ds-danger-border: rgba(180, 45, 30, 0.28);
+
+  --ds-success: #3e6430;      /* Done / Paid / Signed / On track */
+  --ds-success-bg: rgba(62, 100, 48, 0.09);
+  --ds-success-border: rgba(62, 100, 48, 0.26);
+
+  --ds-neutral-bg: rgba(110, 104, 91, 0.09);
+  --ds-neutral-border: rgba(110, 104, 91, 0.22);
+
+  /* ---- App Domain Hairline Indicators (restrained, cohesive) ---- */
+  --ds-app-projects: #a05e14;
+  --ds-app-clients: #1f5c94;
+  --ds-app-finance: #3e6430;
+  --ds-app-hiring: #6d4c85;
+  --ds-app-sales: #9c3b4c;
+
+  /* ---- Typography ---- */
+  --ds-font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --ds-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --ds-font-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  /* Type Scale */
+  --ds-text-xs: 11px;
+  --ds-text-sm: 12.5px;
+  --ds-text-base: 13.5px;
+  --ds-text-md: 15px;
+  --ds-text-lg: 18px;
+  --ds-text-xl: 24px;
+  --ds-text-2xl: 32px;
+  --ds-text-3xl: 40px;
+
+  /* ---- Spacing Scale (4px base unit) ---- */
+  --ds-space-1: 4px;
+  --ds-space-2: 8px;
+  --ds-space-3: 12px;
+  --ds-space-4: 16px;
+  --ds-space-5: 20px;
+  --ds-space-6: 24px;
+  --ds-space-8: 32px;
+  --ds-space-10: 40px;
+  --ds-space-12: 48px;
+
+  /* ---- Radii ---- */
+  --ds-radius-xs: 3px;
+  --ds-radius-sm: 4px;
+  --ds-radius-md: 6px;
+  --ds-radius-lg: 10px;
+  --ds-radius-pill: 999px;
+
+  /* ---- Elevation & Layout ---- */
+  --ds-shadow-sm: 0 1px 2px rgba(30, 28, 23, 0.06);
+  --ds-shadow-md: 0 8px 24px rgba(30, 28, 23, 0.12);
+  --ds-shadow-lg: 0 20px 52px rgba(30, 28, 23, 0.22);
+  --ds-sidebar-w: 244px;
+  --ds-topbar-h: 54px;
+}
+
+[data-theme="dark"] {
+  --ds-bg: #141310;
+  --ds-surface: #1c1a16;
+  --ds-surface-subtle: #23201b;
+  --ds-surface-hover: #2a2620;
+  --ds-sidebar: #100f0c;
+
+  --ds-border: #2f2b24;
+  --ds-border-strong: #464035;
+
+  --ds-ink: #eeeae0;
+  --ds-ink-soft: #bcb6a7;
+  --ds-muted: #938c7e;
+  --ds-faint: #706a5f;
+
+  --ds-accent: #eeeae0;
+  --ds-accent-fg: #141310;
+
+  --ds-us: #e8aa4f;
+  --ds-us-bg: rgba(232, 170, 79, 0.13);
+  --ds-us-border: rgba(232, 170, 79, 0.34);
+
+  --ds-client: #73afe8;
+  --ds-client-bg: rgba(115, 175, 232, 0.14);
+  --ds-client-border: rgba(115, 175, 232, 0.34);
+
+  --ds-danger: #f06e60;
+  --ds-danger-bg: rgba(240, 110, 96, 0.14);
+  --ds-danger-border: rgba(240, 110, 96, 0.36);
+
+  --ds-success: #82b86a;
+  --ds-success-bg: rgba(130, 184, 106, 0.13);
+  --ds-success-border: rgba(130, 184, 106, 0.34);
+
+  --ds-neutral-bg: rgba(188, 182, 167, 0.1);
+  --ds-neutral-border: rgba(188, 182, 167, 0.2);
+
+  --ds-app-projects: #e8aa4f;
+  --ds-app-clients: #73afe8;
+  --ds-app-finance: #82b86a;
+  --ds-app-hiring: #b792d6;
+  --ds-app-sales: #e08698;
+
+  --ds-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --ds-shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+  --ds-shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.6);
+}
